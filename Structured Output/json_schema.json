@@ -1,0 +1,16 @@
+{
+    "title": "Example Schema",
+    "description": "This is an example schema for demonstration purposes.",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "The name of the person."
+        },
+        "age": {
+            "type": "integer",
+            "description": "The age of the person."
+        }
+    },
+    "required": ["name", "age"]
+}
